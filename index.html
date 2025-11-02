@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Listing Page - mettā muse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <button class="header__menu-btn" aria-label="Menu">☰</button>
+                    <span class="header__brand">LOGO</span>
+                </div>
+                <nav class="header__nav">
+                    <a href="#home" class="header__nav-link">HOME</a>
+                    <a href="#deals" class="header__nav-link">DEALS</a>
+                    <a href="#stories" class="header__nav-link">STORIES</a>
+                    <a href="#about" class="header__nav-link">ABOUT</a>
+                    <a href="#contact" class="header__nav-link">CONTACT US</a>
+                </nav>
+                <div class="header__actions">
+                    <button class="header__icon-btn" aria-label="Search">🔍</button>
+                    <button class="header__icon-btn" aria-label="Favorites">❤️</button>
+                    <button class="header__icon-btn" aria-label="Cart">🛒</button>
+                    <button class="header__icon-btn" aria-label="Account">👤</button>
+                    <select class="header__lang-select" aria-label="Language">
+                        <option value="en">EN</option>
+                        <option value="es">ES</option>
+                        <option value="fr">FR</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero__title">DISCOVER OUR PRODUCTS</h1>
+            <p class="hero__description">Lorem ipsum dolor sit amet consectetur. Amet est posuere rhoncus scelerisque.
+                Dolor integer scelerisque nibh amet mi ut elementum dolor.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <div class="main__wrapper">
+                <!-- Sidebar Filters -->
+                <aside class="filters" id="filters">
+                    <div class="filters__header">
+                        <input type="checkbox" id="customizable" class="filters__checkbox">
+                        <label for="customizable" class="filters__label">CUSTOMIZABLE</label>
+                    </div>
+
+                    <div class="filters__groups">
+                        <details class="filter-group" open>
+                            <summary class="filter-group__title">IDEAL FOR</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                                <button class="filter-option__unselect" data-group="ideal">Unselect all</button>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> Men
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> Women
+                                </label>
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> Baby & Kids
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">OCCASION</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">WORK</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">FABRIC</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">SEGMENT</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">SUITABLE FOR</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">RAW MATERIALS</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+
+                        <details class="filter-group">
+                            <summary class="filter-group__title">PATTERN</summary>
+                            <div class="filter-group__options">
+                                <label class="filter-option">
+                                    <input type="checkbox" class="filter-option__input"> All
+                                </label>
+                            </div>
+                        </details>
+                    </div>
+                </aside>
+
+                <!-- Products Section -->
+                <section class="products">
+                    <div class="products__header">
+                        <div class="products__info">
+                            <span class="products__count">3425 ITEMS</span>
+                            <button class="products__toggle-filters" id="toggleFilters">
+                                <span id="filterBtnText">◀ HIDE FILTER</span>
+                            </button>
+                        </div>
+                        <select class="products__sort" id="sortSelect" aria-label="Sort products">
+                            <option value="recommended">RECOMMENDED</option>
+                            <option value="newest">NEWEST FIRST</option>
+                            <option value="popular">POPULAR</option>
+                            <option value="price-high">PRICE: HIGH TO LOW</option>
+                            <option value="price-low">PRICE: LOW TO HIGH</option>
+                        </select>
+                    </div>
+
+                    <div class="products__grid" id="productsGrid"></div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__column">
+                    <h3 class="footer__title">BE THE FIRST TO KNOW</h3>
+                    <p class="footer__text">Sign up for updates from mettā muse.</p>
+                    <form class="footer__form" id="newsletterForm">
+                        <input type="email" class="footer__input" placeholder="Enter your e-mail..." required
+                            aria-label="Email">
+                        <button type="submit" class="footer__btn">SUBSCRIBE</button>
+                    </form>
+                </div>
+
+                <div class="footer__column">
+                    <h3 class="footer__title">CONTACT US</h3>
+                    <p class="footer__text">+44 221 133 5360</p>
+                    <p class="footer__text">customercare@mettamuse.com</p>
+                    <h3 class="footer__title footer__title--spaced">CURRENCY</h3>
+                    <div class="footer__currency">
+                        <span class="footer__flag">🇺🇸</span>
+                        <span>• USD</span>
+                    </div>
+                    <p class="footer__note">Transactions will be completed in Euros and a currency reference is
+                        available on hover.</p>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <div class="footer__links">
+                    <div class="footer__links-column">
+                        <h4 class="footer__links-title">mettā muse</h4>
+                        <a href="#about" class="footer__link">About Us</a>
+                        <a href="#stories" class="footer__link">Stories</a>
+                        <a href="#artisans" class="footer__link">Artisans</a>
+                        <a href="#boutiques" class="footer__link">Boutiques</a>
+                        <a href="#contact" class="footer__link">Contact Us</a>
+                        <a href="#compliance" class="footer__link">EU Compliances Docs</a>
+                    </div>
+
+                    <div class="footer__links-column">
+                        <h4 class="footer__links-title">QUICK LINKS</h4>
+                        <a href="#orders" class="footer__link">Orders & Shipping</a>
+                        <a href="#seller" class="footer__link">Join/Login as a Seller</a>
+                        <a href="#payment" class="footer__link">Payment & Pricing</a>
+                        <a href="#returns" class="footer__link">Return & Refunds</a>
+                        <a href="#faq" class="footer__link">FAQs</a>
+                        <a href="#privacy" class="footer__link">Privacy Policy</a>
+                        <a href="#terms" class="footer__link">Terms & Conditions</a>
+                    </div>
+
+                    <div class="footer__links-column">
+                        <h4 class="footer__links-title">FOLLOW US</h4>
+                        <div class="footer__social">
+                            <a href="#linkedin" class="footer__social-link" aria-label="LinkedIn">in</a>
+                            <a href="#instagram" class="footer__social-link" aria-label="Instagram">📷</a>
+                        </div>
+                        <h4 class="footer__links-title footer__links-title--spaced">mettā muse ACCEPTS</h4>
+                        <div class="footer__payments">
+                            <img src="https://via.placeholder.com/40x25/4169E1/fff?text=GPay" alt="Google Pay"
+                                class="footer__payment-icon">
+                            <img src="https://via.placeholder.com/40x25/000/fff?text=MC" alt="Mastercard"
+                                class="footer__payment-icon">
+                            <img src="https://via.placeholder.com/40x25/1434CB/fff?text=PP" alt="PayPal"
+                                class="footer__payment-icon">
+                            <img src="https://via.placeholder.com/40x25/00457C/fff?text=Amex" alt="Amex"
+                                class="footer__payment-icon">
+                            <img src="https://via.placeholder.com/40x25/F7B600/000?text=APay" alt="Apple Pay"
+                                class="footer__payment-icon">
+                            <img src="https://via.placeholder.com/40x25/635BFF/fff?text=OPay" alt="Pay"
+                                class="footer__payment-icon">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__copyright">
+                <p>Copyright © 2023 mettamuse. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
